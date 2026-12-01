@@ -1,0 +1,29 @@
+{
+  "name": "dashboard-race",
+  "version": "1.0.1",
+  "description": "",
+  "main": "dataService.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheOneGingerGuy/Dashboard-race.git"
+  },
+  "keywords": [],
+  "author": "Ben_Andrade <bandra665@west-mec.org> (https://github.com/TheOneGingerGuy)",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TheOneGingerGuy/Dashboard-race/issues"
+  },
+  "homepage": "https://github.com/TheOneGingerGuy/Dashboard-race#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "ejs-lint": "^2.0.1",
+    "express": "^5.3.0"
+  }
+}
